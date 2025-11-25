@@ -1,3 +1,3 @@
-# Recursos
+# Documentación del Modelo de Base de Datos
 
-Adjuntar el pdf del diccionario de datos generado desde vertabelo con toda la documentación de la estructura de la base de datos.
+Los siguientes PDF fueron exportados desde Vertabelo y muestran cómo está hecha mi base de datos. El primer archivo es el modelo lógico, donde se pueden ver las tablas, sus atributos y cómo se relacionan entre ellas. El segundo es el modelo físico, que muestra ya la base de datos tal como se usa en MySQL, con tipos de datos, claves y toda la estructura final. Estos documentos sirven para entender cómo está organizada la base de datos del proyecto.
